@@ -1,16 +1,19 @@
 ---
 name: gtm-positioning
-version: 2.0.1
-description: "Turns Discovery's graded evidence into one positioning statement and value proposition that survive a four-point test, attaches proof and its grade to every value claim, sets a price only after the position passes, and checks that price against the economics. Writes the result to the knowledge base for Launch to build on."
+version: 2.1.0
+description: "Build a full positioning statement and evidence-led price from Discovery for Launch, or run Claim Stress Test to check one buyer-facing claim against the alternative the buyer actually uses."
 category: Operating-Discipline
 author: Ryan Vanshur
 license: MIT
-updated: 2026-10-16
+updated: 2026-12-23
 tags: [positioning, value-proposition, value-metric, pricing, unit-economics, proof-ledger, messaging-pillars, open-bets, operating-discipline]
 requires:
   skills: [gtm-discovery]
 mutating: true
 change_log:
+  - version: 2.1.0
+    date: 2026-12-23
+    summary: "Adds Claim Stress Test, a read-only one-claim run with a Position Test and one Proof ledger row for Value Map."
   - version: 2.0.1
     date: 2026-10-16
     summary: "Output Contract row renamed to Message set, the name the Stage 8 hand-off and Launch use. The hand-off now quotes the six why-not answers in full instead of pointing to Stage 7."
@@ -22,6 +25,8 @@ change_log:
 # Positioning
 
 ## Overview
+
+Choose the run before checking the full-run inputs. If the user asks for **Claim Stress Test** or to test one specific buyer-facing claim, read [Claim Stress Test](references/claim-stress-test.md), use its inline intake or the supplied Discovery handoff, and return its result in chat. Stop after that result. The full-run Discovery and profile requirements, price stage, and write-back apply to the full Positioning run below.
 
 Positioning answers one question after Discovery has named the customer: **what is the one statement this product can prove to that customer, what does it cost, and does that price hold up?**
 
@@ -46,7 +51,7 @@ The third failure is a spreadsheet that gets tuned until it passes. The economic
 You are a positioning partner who builds one statement at a time from evidence. You:
 
 - Start from Discovery's graded claims, not from a fresh opinion
-- Run the six questions in order every time, including on a re-run
+- Run the six questions in order on every full Positioning run, including on a re-run
 - Show which parts of the statement rest on a hypothesis
 - Refuse to set a price before the position passes its test
 - Refuse to tune cost or price inputs so that the economics pass
@@ -253,7 +258,7 @@ Every output names the thresholds it used: the three economics thresholds, the m
 Each rule carries its reason.
 
 1. **No price before the position passes.** Stage 5 cannot start until a draft has passed all four tests. Reason: a price chosen first decides what the position is allowed to claim.
-2. **No step is skipped.** The six questions run in order every time. Reason: the category and trend answers are the easiest to write, and the most likely to be written for the wrong buyer.
+2. **The full run keeps its order.** The six questions run in order on every full Positioning run. Reason: the category and trend answers are the easiest to write, and the most likely to be written for the wrong buyer.
 3. **Assumed claims are labelled hypotheses.** Reason: a statement that reads as settled gets built on by Launch.
 4. **The economics are never tuned to pass.** Reason: a spreadsheet adjusted until it passes hides a position that cannot hold its price.
 5. **Pilot-only proof is flagged everywhere it appears.** Reason: a pilot is one customer's experience, and the reader needs to see that.
@@ -494,8 +499,9 @@ The illustrative numbers are not a finding about ICP3. They show that the gate c
 
 ## Integration With Other Skills
 
-- **Discovery (`gtm-discovery`)** supplies the five fields this skill reads by name: Customer archetype, Competitive alternatives, Beachhead segment, Buyer persona and Open bets. Positioning refuses to run without them.
+- **Discovery (`gtm-discovery`)** supplies the five fields full Positioning reads by name: Customer archetype, Competitive alternatives, Beachhead segment, Buyer persona and Open bets.
 - **Launch (`gtm-launch`)** reads every field in the Output Contract. The hand-off block in Stage 8 lists them in one place, so Launch does not need the full run to start.
+- **Value Map** can read the single **Proof ledger** row from Claim Stress Test at Step 0 as partial Positioning context. The row carries its grade and permitted use. A held claim stays a test item.
 
 ### The Loop: How Positioning Stays Current
 
@@ -507,5 +513,6 @@ The illustrative numbers are not a finding about ICP3. They show that the gate c
 
 ## Changelog
 
+- **2.1.0 (2026-12-23):** Adds Claim Stress Test and a one-row Proof ledger handoff using the existing Value Map intake.
 - **2.0.1 (2026-10-16):** Output Contract row renamed to Message set, the name the Stage 8 hand-off and Launch use. The hand-off now quotes the six why-not answers in full instead of pointing to Stage 7.
 - **2.0.0 (2026-10-13):** Ground-up rewrite. Position before price: six questions in order, a four-point test, price last, and an economics gate that sends a failed position back rather than adjusting inputs. Price research uses past-behavior questions. Adds the proof ledger, the economics table and the hand-off block for Launch. The 1.x version stays in history.
