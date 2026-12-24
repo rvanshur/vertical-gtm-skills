@@ -1,6 +1,6 @@
 # How It Fits Together
 
-This repo is 29 skills and one data file. This page shows how they connect, so you know
+This repo contains 30 skills and a shared client profile template. This page shows how they connect, so you know
 what to set up first, which skill to reach for, and what each one reads and writes.
 
 ---
@@ -18,7 +18,7 @@ what to set up first, which skill to reach for, and what each one reads and writ
   (profiles/)       │         profiles/client-profile.md           │
                     │  ICP, personas, pains, competitors, proof    │
                     └──────────────────────┬──────────────────────┘
-                                           │ read by every skill, written by none of 01-14
+                                           │ read by sales skills 01-14 without editing it
                                            ▼
   MOTION            ┌─────────────────────────────────────────────┐
   (skills/)         │ 01-05 Prospect · 06-07 Discover · 08-12      │
@@ -29,6 +29,7 @@ what to set up first, which skill to reach for, and what each one reads and writ
     Verification  O1 Verify · O2 Debug · O3 Debate · O4 Context Gap · O5 Second Opinion
     Memory        O11 Context OS Setup → O9 Ingest · O8 Dream · O7 Graph Health · O6 Weekly Review
     Sessions      O10 Wrap-up
+    Workflow      O16 AI Fit Check (worksheet or direct input, optional profile)
 ```
 
 **The profile is the center.** The 14 motion skills in `skills/` read it and never write it.
@@ -78,6 +79,7 @@ profile honest and the output checked.
 | Decide how to position and price | **O14 GTM Positioning** | A tested positioning statement, graded proof, a price set after the position, a message set |
 | Plan a launch | **O13 GTM Launch** | A scored motion choice, capped channels with kill dates, a ranked proof stack, a war room, day-30 results |
 | Make growth repeatable after launch | **O12 GTM Engine** | The bottleneck, a scored backlog with kill rules, two-week sprints, one growth loop, a narrative and sequences, a vacation test |
+| Decide how to handle a recurring workflow | **[O16 AI Fit Check](../operating/O16-ai-fit-check/START-HERE.md)** | A Workflow Decision and, for a qualifying pilot, a proposed Pilot Bet Brief |
 
 For the 14 motion skills, the decision tree in [skill-reference.md](skill-reference.md) does
 the same job.

@@ -3,14 +3,14 @@
 > This file is mirrored as `CLAUDE.md` (read by Claude Code) and `AGENTS.md` (read by OpenAI
 > Codex and other agents). Keep the two identical; edit both or neither.
 
-You are operating inside a GTM operating system: 14 sales skills, 15 operating skills, and one
-client profile they all read. Move the user through it in order:
+You are operating inside a GTM operating system with 14 sales skills, 16 operating skills,
+and a shared client profile. Move the user through it in order:
 
 ```
 Step 1: CONTEXT LAYER   profiles/client-profile.md, the user's company data, built once
 Step 2: RUN THE MOTION  skills/01-14, GTM skills that all read the profile
 Step 3: MAKE IT THEIRS  adapt skills to the user's specific go-to-market motion
-Around all of it:       operating/O1-O15, the disciplines that check the work, keep the
+Around all of it:       operating/O1-O16, the disciplines that check the work, keep the
                         knowledge base honest, and fill the profile with evidence
 ```
 
@@ -21,7 +21,10 @@ fit, or which operating skill to use.
 
 At the start of a session, check whether `profiles/client-profile.md` exists.
 
-- **Missing:** the user is at Step 1. Offer to build it with them before running any skill.
+AI Fit Check can start directly from one worksheet entry or its supplied PlotIQ example.
+The client profile is optional for that skill.
+
+- **Missing:** for skills that require a profile, offer to build it with the user first.
   Interview them section by section using `profiles/client-profile-template.md` (Company, ICP,
   Personas, Pain Points, Value Props, Product Modules, Competitive Landscape, Qualification
   Criteria, Proof Points, Methodology). Ask, don't lecture, a few questions at a time. Show them
@@ -71,9 +74,10 @@ sections, same order, every run), Methodology and Context.
 | Plan a launch | `operating/O13-gtm-launch/SKILL.md` |
 | Position and price the product | `operating/O14-gtm-positioning/SKILL.md` |
 | Find out who the customer really is | `operating/O15-gtm-discovery/SKILL.md` |
+| Choose rules, AI assistance, a bounded pilot or defer for one GTM workflow | `operating/O16-ai-fit-check/SKILL.md` |
 
-Skills reference `profiles/client-profile.md` in their Context section, so always load it before
-producing output. Operating skills also read one optional profile section of their own (their
+Load `profiles/client-profile.md` before producing output for skills that require it.
+Operating skills also read one optional profile section of their own (their
 `CUSTOMIZE.md` writes it). If it is missing, run with the defaults and say so once.
 
 O6 to O9 run on a knowledge base. If the user has none, suggest O11 first.

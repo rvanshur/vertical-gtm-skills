@@ -19,7 +19,7 @@ Every example on this page uses PlotIQ, the made-up deathcare software company i
 
 ## Step 1: Fill The Profile, In The Right Order
 
-Your company's data lives in one file, **`profiles/client-profile.md`**, and every skill reads it through its Context section. This is the main customization point, and you touch exactly one file. The [Client Profile Template](../profiles/client-profile-template.md) walks through each section.
+The sales skills share **`profiles/client-profile.md`**. Start with the [Client Profile Template](../profiles/client-profile-template.md). For operating skills, check the inputs for the task. [AI Fit Check](../operating/O16-ai-fit-check/START-HERE.md) accepts a worksheet or direct input without a profile.
 
 ### Which Profile Sections Feed Which Skills
 
@@ -52,7 +52,7 @@ Run the three tests at the bottom of the template (the new-hire test, the swap t
 
 ## Step 2: Run A Skill's CUSTOMIZE.md
 
-Every skill, all 29 of them, ships a `CUSTOMIZE.md` next to its `SKILL.md`. It is an interview, not a form:
+Each of the 30 skills ships a `CUSTOMIZE.md` next to its `SKILL.md`. Use it as an interview guide.
 
 1. **Run the stock skill first** on 2-3 real accounts. You cannot judge a customization you have not compared to a baseline.
 2. **Open the skill's `CUSTOMIZE.md`**, copy the prompt block into Claude Code (or Claude.ai, or Codex) with the `SKILL.md` attached, and answer the questions one at a time.

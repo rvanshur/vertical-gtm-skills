@@ -1,10 +1,12 @@
 # Vertical SaaS GTM Skills for Claude Code
 
-**A GTM operating system for vertical SaaS teams: 14 sales skills, 15 operating skills, one client profile they all read, and a step-by-step guide for making every piece your own. Built for [Claude Code](https://claude.ai/code). The same files are documented for [OpenAI Codex](https://openai.com/codex/) and a [custom GPT in ChatGPT](docs/chatgpt-gpt-setup.md).**
+**A GTM operating system for vertical SaaS teams with 14 sales skills, 16 operating skills, a shared client profile, and a guide for making each piece your own. Built for [Claude Code](https://claude.ai/code). The library includes setup guides for [OpenAI Codex](https://openai.com/codex/) and a [custom GPT in ChatGPT](docs/chatgpt-gpt-setup.md).**
 
 Turn Claude into your team's sales methodology engine. These aren't prompt templates. They're codified playbooks that score deals, prep meetings, coach calls, build outbound sequences and map stakeholders, all grounded in your company's actual ICP, personas, competitors and proof points. Around them sits an operating layer: the disciplines that check the work before it ships, keep a knowledge base honest, and turn strategy into the profile the sales skills run on.
 
-One client profile file. Twenty-nine skills. One worked example company, used everywhere, so you can see exactly what good output looks like.
+All 30 skills are free to read and copy on GitHub. The [Guild Skills Library](https://verticalgtmguild.com/skills) also offers packaged ZIPs to verified subscribers who sign in.
+
+**Try one without a profile.** Open [AI Fit Check](operating/O16-ai-fit-check/START-HERE.md) and use its fictional case. From a clone, copy the entire `operating/O16-ai-fit-check/` folder into your workspace as `.claude/skills/ai-fit-check/`. The subscriber ZIP already calls that folder `ai-fit-check`. Keep the examples and references together.
 
 ---
 
@@ -12,7 +14,7 @@ One client profile file. Twenty-nine skills. One worked example company, used ev
 
 A complete AI-powered GTM suite designed for vertical SaaS companies. Each sales skill encodes proven frameworks (SPIN, MEDDPICC, Challenger) into structured instructions that produce operational output, like call sheets, deal scorecards, battlecards, outbound sequences and coaching reports.
 
-**The key insight:** Your company's data lives in **one file**, [`profiles/client-profile.md`](profiles/client-profile-template.md). Every skill reads from it. None of them contain it. Update the profile once and every skill inherits the change on its next run. When you move to a new vertical or client engagement, you swap that one file. The methodology stays the same. The profile is the fuel.
+**Your shared context.** Save your own copy of the [profile template](profiles/client-profile-template.md) as `profiles/client-profile.md`. The 14 sales skills use it for your market, customer and product details. Keep that file private. AI Fit Check can start with one worksheet or a fictional example.
 
 ### The System, Three Steps, in Order
 
@@ -24,7 +26,7 @@ This is a framework with templates, not a pile of prompts. It is built to be wal
 | **2. Run the motion** | The 14 sales skills read that one file and produce operational artifacts | [`skills/`](skills/) |
 | **3. Make it yours** | Adapt skills to your specific go-to-market motion, keeping the anatomy | [`docs/customization.md`](docs/customization.md) + each skill's `CUSTOMIZE.md` |
 
-Skip step 1 and every skill degrades to generic output. Do step 1 well and steps 2 and 3 compound.
+For sales work, start with the profile. Specific evidence keeps a score or a recommendation grounded in your business.
 
 **How the pieces connect**, including what to set up first and which operating skill to reach for, is drawn out in **[docs/how-it-fits.md](docs/how-it-fits.md)**.
 
@@ -60,7 +62,7 @@ This repo is the free tier of a larger GTM operating system. It is the working b
 | Layer | What it decides | Where it lives |
 |---|---|---|
 | **Strategy** | Who the customer actually is, how you price and position against real alternatives, how a launch runs as a system, how growth keeps running without a hero | The four strategy skills in [`operating/`](operating/) (O12 to O15), and the thinking behind them in the [Operator's Toolkit series](https://substack.com/@verticalgtmguild) |
-| **Context** | The facts every other skill runs on | [`profiles/client-profile.md`](profiles/client-profile-template.md) |
+| **Context** | The facts your sales skills use | [`profiles/client-profile.md`](profiles/client-profile-template.md) |
 | **Execution** | The work a sales team runs every day: qualification, outbound, meeting prep, deal scoring, coaching, handoff | The 14 skills in [`skills/`](skills/) |
 | **Discipline** | Whether the work is real before it ships, and whether the team's knowledge stays true | The verification, memory and session skills in [`operating/`](operating/) |
 
@@ -118,7 +120,7 @@ Skills are organized by deal stage, matching the natural flow of a B2B sales cyc
 
 ---
 
-## The 15 Operating Skills
+## The 16 Operating Skills
 
 The 14 sales skills are the motion. [`operating/`](operating/) is the layer that keeps the motion honest: the disciplines that decide whether work is real before it ships, the memory that keeps what the team learns, and the strategy work that fills the profile with evidence. They are numbered as a countdown, so O1 is the one that matters most.
 
@@ -151,10 +153,11 @@ The 14 sales skills are the motion. [`operating/`](operating/) is the layer that
 | O13 | **[GTM Launch](operating/O13-gtm-launch/SKILL.md)** | Turns a position that passed its test into a dated launch plan: a scored motion decision, every channel capped with a kill date, a ranked proof stack, a staffed war room, and the results Engine reads at day 30 |
 | O14 | **[GTM Positioning](operating/O14-gtm-positioning/SKILL.md)** | Turns Discovery's graded evidence into one positioning statement that survives a four-point test, proof graded on every claim, a price set only after the position passes, and a message set for Launch |
 | O15 | **[GTM Discovery](operating/O15-gtm-discovery/SKILL.md)** | Archetype diagnosis and customer evidence: every belief graded assumed, heard, seen or confirmed, the real alternatives, a starting segment, and open bets the next skill won't build on |
+| O16 | **[AI Fit Check](operating/O16-ai-fit-check/SKILL.md)** | Decide whether one workflow needs rules, AI assistance, a bounded pilot, or more evidence. Uses Lesson 6.2's worksheet or equivalent direct intake. [Claude Code quick start](operating/O16-ai-fit-check/START-HERE.md) |
 
 O15 GTM Discovery, O14 GTM Positioning, O13 GTM Launch and O12 GTM Engine are original rewrites (2.x) built around the Guild archetypes and the evidence ladder.
 
-Every one of the 29 skills ships with a `CUSTOMIZE.md`, a paste-in interview that adapts it to your motion. Each operating skill's interview writes one small section into your profile, and the skill reads it on its next run. The full map is in [docs/how-it-fits.md](docs/how-it-fits.md).
+Every skill ships with a `CUSTOMIZE.md` interview that adapts it to your motion. Operating skills can use the corresponding section of your profile. AI Fit Check also runs directly from a worksheet or input card. The full map is in [docs/how-it-fits.md](docs/how-it-fits.md).
 
 ---
 
@@ -179,16 +182,16 @@ cd vertical-gtm-skills
 ```
 
 ### Step 2: Wire in Your Client Profile
-Fill out the **[Client Profile Template](profiles/client-profile-template.md)** for your company (the completed [PlotIQ example](profiles/examples/plotiq-example.md) shows the target density), then save it at the path every skill reads from:
+Fill out the **[Client Profile Template](profiles/client-profile-template.md)** for your company (the completed [PlotIQ example](profiles/examples/plotiq-example.md) shows the target density), then save it at the shared path shown below. If you already have a profile, keep it and skip the copy commands.
 
 ```bash
-cp your-completed-profile.md profiles/client-profile.md
+cp -n your-completed-profile.md profiles/client-profile.md
 ```
 
-That's the wiring. Every skill already includes the line that reads from this path, so there is no per-skill configuration. Want to see output before writing your own? Copy the PlotIQ example into place and run a skill against it:
+To explore with fictional records first, use this command instead. It leaves an existing profile in place.
 
 ```bash
-cp profiles/examples/plotiq-example.md profiles/client-profile.md
+cp -n profiles/examples/plotiq-example.md profiles/client-profile.md
 ```
 
 ### Step 3: Pick Your Three
@@ -218,7 +221,7 @@ More ways to run the skills (from your own project, as slash commands) are in [d
 
 ### The Client Profile Pattern
 
-Every skill reads from the same file, `profiles/client-profile.md`. The skills don't contain your data. They point to it. This is what makes the system portable, and what keeps 29 skills from drifting apart:
+The library shares one client profile, `profiles/client-profile.md`. The skills point to your data there and keep the methods portable:
 
 ```
 ┌─────────────────────────────────────────┐
@@ -239,7 +242,7 @@ Every skill reads from the same file, `profiles/client-profile.md`. The skills d
  Scorecard     Call Sheet      Coaching Report
 ```
 
-**Same methodology. Same frameworks. Different vertical.** Swap the Client Profile, and every skill adapts.
+**Same methodology. Same frameworks. Different vertical.** Swap the Client Profile to adapt the sales skills to your market.
 
 ### Skill Chaining
 
