@@ -107,7 +107,7 @@ The worked examples use the PlotIQ cast and one story that runs through all five
 **One case study, everywhere.** Every worked example in all 29 skills and the docs now uses the
 same fictional company, Lexora (a legal-ops platform), and the same cast of accounts, people and
 competitors. The cast is defined once, at the bottom of
-[`profiles/examples/legal-ops-example.md`](profiles/examples/legal-ops-example.md), so you can
+[`profiles/examples/legal-ops-example.md`](profiles/examples/archive/lexora-legal-ops-example.md), so you can
 follow one deal (Corvane Industrial) from qualification to handoff.
 
 **New docs**

@@ -30,7 +30,7 @@ When you tell Claude "prep me for a discovery call with Quill Hollow Memorial Pa
 
 ## Step 1: Fill Out Your Client Profile
 
-Open **[client-profile-template.md](../profiles/client-profile-template.md)** and complete every section, then save your copy as **`profiles/client-profile.md`**, the one path every skill reads from. This is the most important step. The quality of every skill's output depends on the quality of this file. The completed [PlotIQ example](../profiles/examples/plotiq-example.md) shows the density to aim for.
+For the sales skills, complete the [client profile template](../profiles/client-profile-template.md) and save it privately as **`profiles/client-profile.md`**. The [PlotIQ example](../profiles/examples/plotiq-example.md) shows how much detail to include. To try a workflow decision first, [AI Fit Check](../operating/O16-ai-fit-check/START-HERE.md) has a self-contained example.
 
 ### What to Have Ready
 - Your ICP definitions (who you sell to, who you don't)
@@ -50,7 +50,7 @@ If you only have time for two sections, do **ICP Definitions** and **Competitive
 
 **Want to see output first?** Copy the example into place and run any skill against it:
 ```bash
-cp profiles/examples/plotiq-example.md profiles/client-profile.md
+cp -n profiles/examples/plotiq-example.md profiles/client-profile.md
 ```
 Swap in your own profile when you're ready.
 
@@ -133,7 +133,7 @@ If you'd rather work from another project folder, add this to that project's `CL
 ## GTM Skills
 When I ask for sales-related tasks, read and follow the relevant skill from:
 /path/to/vertical-gtm-skills/skills/
-The client profile every skill reads is at:
+The shared profile for the sales skills lives at this path:
 /path/to/vertical-gtm-skills/profiles/client-profile.md
 
 Available skills:

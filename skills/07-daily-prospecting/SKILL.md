@@ -146,7 +146,7 @@ To try the skill without your own data, use `examples/try-it.md`, which holds a 
 
 **This skill does not contain company-specific information. It points to it.**
 
-> **Load the profile from [`profiles/client-profile.md`](../../profiles/client-profile.md) before starting.** That single file is shared by all 14 skills in this suite. Update it once and every skill inherits the change on its next run. That file is not in this repo yet: to try the skill, use the example profile at `profiles/examples/plotiq-example.md`, and to set up your own company, copy `profiles/client-profile-template.md` to `profiles/client-profile.md`.
+> **Load the profile from `profiles/client-profile.md` before starting.** That single file is shared by all 14 skills in this suite. Update it once and every skill inherits the change on its next run. That file is not in this repo yet: to try the skill, use the example profile at `profiles/examples/plotiq-example.md`, and to set up your own company, copy `profiles/client-profile-template.md` to `profiles/client-profile.md`.
 
 Throughout this skill, `{Profile: X}` means "section X of `profiles/client-profile.md`". Sections this skill reads:
 

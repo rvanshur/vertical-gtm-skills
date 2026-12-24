@@ -96,7 +96,7 @@ thing as a Claude Project.
 
 ## The Operating Skills in ChatGPT
 
-The 15 skills in `operating/` work the same way (skill file plus profile), with two caveats.
+There are 16 skills in `operating/`. Check each skill for its inputs. [AI Fit Check](../operating/O16-ai-fit-check/examples/blank-input.md) accepts a worksheet or a direct input card and can run without a profile. Keep two limitations in mind.
 Weekly Review, Graph Health, Dream and Ingest expect a folder-based knowledge base, which a GPT
 does not have, so they are best run in Claude Code. And Second Opinion is naturally a job for
 ChatGPT when your work is built in Claude: paste the review packet it produces into ChatGPT, and

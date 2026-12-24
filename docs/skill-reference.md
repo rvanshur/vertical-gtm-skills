@@ -2,7 +2,7 @@
 
 Quick-reference guide for choosing the right skill, understanding inputs and outputs, and chaining skills together.
 
-The repository holds 29 skills. The 14 sales skills live in `skills/` and are numbered 01 to 14. The 15 operating skills live in `operating/` and are numbered O1 to O15. Each entry below names the folder it lives in, so you can open the `SKILL.md` directly.
+The repository holds 30 skills. The 14 sales skills live in `skills/` and are numbered 01 to 14. The 16 operating skills live in `operating/` and are numbered O1 to O16. Each entry below names the folder it lives in, so you can open the `SKILL.md` directly.
 
 ---
 
@@ -239,7 +239,7 @@ These figures are taken from the skill files. If you change a skill's scoring, c
 
 ## The Operating Layer
 
-The 15 skills in `operating/` are not stage-specific. They run around the sales work. Each one adds an optional section of its own to the client profile, which its `CUSTOMIZE.md` interview writes. Which one to use, what each reads from the profile, and the order to set them up in are in [How It Fits Together](how-it-fits.md).
+The 16 skills in `operating/` support work across stages. See [How It Fits Together](how-it-fits.md) for setup order and profile inputs. AI Fit Check can work directly from a worksheet or one input card.
 
 The three families below use the same layout. Each table gives one line per skill. It names what the skill does, what it reads, and the field names it hands on. The shared words for each family come after its table, quoted from the skill files.
 
@@ -288,6 +288,10 @@ The three families below use the same layout. Each table gives one line per skil
 | O14 GTM Positioning (`operating/O14-gtm-positioning`, 2.0.1) | Tests a positioning statement, its graded proof, a price and a message set | Discovery's five fields, the profile sections named in its Input Contract, deal and pricing history, its `## Positioning` section | Positioning statement, Value proposition, Proof ledger, Message set, Price and value metric, Economics, Open bets |
 | O13 GTM Launch (`operating/O13-gtm-launch`, 2.0.1) | Plans a launch with capped channels and kill dates, then reviews at day 30 | Its `## Launch Plan` section, its `## Positioning` section, Company, Buyer Personas, Competitive Landscape, Proof Points, the Positioning and Discovery hand-offs, and Engine's hand-off in Results mode | Part A, written before launch, holds Motion decision, Kill rules per channel, Proof stack, Content plan, Roster, Funnel targets, Economics status, Experiments, Launch budget, Launch date. Part B, written at day 30, holds Launch data, Current customers and retention, Open-bet test results, Conversion rate with n, Lead quality, Economics status (day 30) |
 | O12 GTM Engine (`operating/O12-gtm-engine`, 2.0.0) | Finds the bottleneck, then runs a scored backlog in two-week sprints | Its `## Growth System` section, the approver named in `## Launch Plan`, Company, ICP Definitions, Buyer Personas, Proof Points, the Launch and Positioning hand-offs, Discovery's archetype | Retrospective, Bottleneck, Backlog, Sprint record, Loop design, Narrative, Sequences, Metrics board, Vacation test, Re-grade requests, Open bets returned, Growth System |
+
+### Workflow decisions
+
+[O16 AI Fit Check](../operating/O16-ai-fit-check/START-HERE.md) takes one recurring workflow and returns Rules, Assist, Bounded Pilot or Defer. A qualifying pilot also gets a proposed Pilot Bet Brief. The reviewer decides whether to proceed.
 
 **Shared words in the strategy family.** O14 and O15 define the evidence ladder in their own Evidence Ladder section. O12 and O13 quote its grade words from the hand-off, unchanged.
 

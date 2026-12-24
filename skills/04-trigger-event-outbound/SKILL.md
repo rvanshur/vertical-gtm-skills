@@ -159,7 +159,7 @@ when the user asks for one.
 
 **This skill does not contain client-specific information. It reads it from the client profile.**
 
-Load the client profile from [`profiles/client-profile.md`](../../profiles/client-profile.md) before
+Load the client profile from `profiles/client-profile.md` before
 starting. Throughout this skill, `{Client Profile: X}` means section X of that file. The sections this
 skill reads are in the table below. That file is not in this repo yet: to try the skill, use the example profile at `profiles/examples/plotiq-example.md`, and to set up your own company, copy `profiles/client-profile-template.md` to `profiles/client-profile.md`.
 
